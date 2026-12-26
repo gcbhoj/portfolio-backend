@@ -30,10 +30,10 @@ import io.swagger.v3.oas.annotations.servers.Server;
             description = "Local Environment",
             url = "http://localhost:8080"
         ),
-//        @Server(
-//            description = "Production Environment",
-//            url = ""
-//        )
+        @Server(
+            description = "Production Environment",
+            url = "https://portfolio-backend-38ts.onrender.com"
+        )
     }
 
 )
